@@ -7,7 +7,7 @@ name = "XWiki"
 description.en = "Collaboration tool based on the wiki principle"
 description.fr = "Outil de collaboration basé sur le principe du wiki"
 
-version = "18.8.0~ynh1"
+version = "18.9.0~ynh1"
 
 maintainers = ["Josué Tille"]
 
@@ -64,8 +64,8 @@ ram.runtime = "2G"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://nexus.xwiki.org/nexus/content/groups/public/org/xwiki/platform/xwiki-platform-distribution-jetty-hsqldb/18.8.0/xwiki-platform-distribution-jetty-hsqldb-18.8.0.zip"
-        sha256 = "5f593de7b44e33afda0a54e69244b75906ace83603b4c2157bfc8f867b9d367b"
+        url = "https://nexus.xwiki.org/nexus/content/groups/public/org/xwiki/platform/xwiki-platform-distribution-jetty-hsqldb/18.9.0/xwiki-platform-distribution-jetty-hsqldb-18.9.0.zip"
+        sha256 = "1408570239d55ca640778dffaffb451597fc8e9ffed984be67116c6d9f6d0544"
         format = "zip"
 
         [resources.sources.jdbc]
