@@ -7,7 +7,7 @@ name = "XWiki"
 description.en = "Collaboration tool based on the wiki principle"
 description.fr = "Outil de collaboration basé sur le principe du wiki"
 
-version = "18.9.0~ynh1"
+version = "18.10.0~ynh1"
 
 maintainers = ["Josué Tille"]
 
@@ -64,14 +64,14 @@ ram.runtime = "2G"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://nexus.xwiki.org/nexus/content/groups/public/org/xwiki/platform/xwiki-platform-distribution-jetty-hsqldb/18.9.0/xwiki-platform-distribution-jetty-hsqldb-18.9.0.zip"
-        sha256 = "1408570239d55ca640778dffaffb451597fc8e9ffed984be67116c6d9f6d0544"
+        url = "https://nexus.xwiki.org/nexus/content/groups/public/org/xwiki/platform/xwiki-platform-distribution-jetty-hsqldb/18.10.0/xwiki-platform-distribution-jetty-hsqldb-18.10.0.zip"
+        sha256 = "7b047fce17036450c8e646271e9c5343ecc629452e3e043306e69da5b2d20661"
         format = "zip"
 
         [resources.sources.jdbc]
-        url = "https://jdbc.postgresql.org/download/postgresql-42.7.14.jar"
-        rename = "postgresql-42.7.14.jar"
-        sha256 = "73914527305a40cce504b0d3d90b23caf565136912d607ae8ae7c5895512332c"
+        url = "https://jdbc.postgresql.org/download/postgresql-42.7.15.jar"
+        rename = "postgresql-42.7.15.jar"
+        sha256 = "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881"
 
         # Note that xq is available on debian package since debian 12
         # So on bookworm should just remove this and use official package
