@@ -36,6 +36,6 @@ test_format = 1.0
     sandbox.expect_content = "The sandbox is a part of your wiki that you can freely modify"
 
     admin.path = "/bin/admin/XWiki/XWikiPreferences?xpage=plain&outputSyntax=plain"
-    admin.expect_content = 'Look & Feel Change the aspect and layout of the wiki.'
+    admin.expect_content = 'Manage users, groups, and their access rights.'
     admin.logged_on_sso = true
     admin.logged_as_admin = true
